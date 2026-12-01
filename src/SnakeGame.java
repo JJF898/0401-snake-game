@@ -173,11 +173,12 @@ public class SnakeGame extends PApplet {
                 segment.getPosition().y * SQUARE_SIZE, SQUARE_SIZE, SQUARE_SIZE);
     }
 
-    // TODO: Implement drawBody()
-    // Draws the snake's body
     public void drawBody() {
-        // HINT: Make use of drawSegment()!
-
+        SnakeSegment segment = snake.getBody();
+        while (segment != null) {
+            drawSegment(segment);
+            segment = segment.getNext();
+        }
     }
 
     public PImage loadAsset(String path) {
