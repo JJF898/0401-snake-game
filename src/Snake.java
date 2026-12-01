@@ -82,7 +82,7 @@ public class Snake {
     // TODO: Implement getBody()
     // Returns the start of the snake's body (NOT the head!)
     public SnakeSegment getBody() {
-        return null;
+        return this.head.getNext();
     }
 
     // OPTIONAL: Implement an algorithm that moves the snake towards the food
