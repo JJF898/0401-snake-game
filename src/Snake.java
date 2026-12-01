@@ -8,7 +8,7 @@ import java.util.ArrayList;
 
 public class Snake {
     private SnakeSegment head;
-    private Direction direction; // TODO: Set the default direction to RIGHT
+    private Direction direction = Direction.RIGHT;
 
     private boolean shouldGrow = false;
 
@@ -64,11 +64,11 @@ public class Snake {
         // HINT: Add and remove nodes here
 
         // TODO: Uncomment and use the following code snippet!
-        // if (!shouldGrow) {
-        // removeTail();
-        // } else {
-        // shouldGrow = false;
-        // }
+        if (!shouldGrow) {
+        removeTail();
+        } else {
+        shouldGrow = false;
+        }
 
         // OPTIONAL: Handle the edges of the board (SnakeGame.WIDTH / SnakeGame.HEIGHT)
         // Either wrap around to the opposite side, or treat hitting an edge as a collision
